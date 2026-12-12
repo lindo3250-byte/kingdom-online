@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kingdom Online</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Kingdom Online</h1>
+          <p id="status">Conectando...</p>
+        </div>
+        <div class="name-box">
+          <label for="name">Nome</label>
+          <input id="name" maxlength="18" value="Aventureiro" />
+        </div>
+      </header>
+
+      <section class="game-shell">
+        <canvas id="game" width="800" height="600" aria-label="Mapa do jogo"></canvas>
+        <aside>
+          <h2>Jogadores</h2>
+          <ul id="players"></ul>
+          <div class="controls">
+            <strong>Controles</strong>
+            <span>WASD ou setas</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="/game.js"></script>
+  </body>
+</html>
